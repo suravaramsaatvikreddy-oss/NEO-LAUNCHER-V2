@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NEO Launcher</string>
+    <string name="set_default_home">SET AS DEFAULT HOME</string>
+    <string name="open_launcher">OPEN LAUNCHER</string>
+    <string name="open_settings">SETTINGS</string>
+    <string name="search_hint">SEARCH APPS</string>
+    <string name="add_app">Add app</string>
+</resources>
